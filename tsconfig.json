@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "outDir": "dist",
+  "strict": false,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+  "types": ["node"],
+    "noImplicitAny": false
+  },
+  "include": ["src", "step-definitions", "wdio.conf.ts"]
+}
