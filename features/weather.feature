@@ -19,3 +19,4 @@ Feature: Weather Forecasts with Positive and Negative Tests
     Given I want to test negative scenario with "current" weather forecast for "InvalidCity123"
     When I fetch the forecast
     Then I should get forecast data
+1
